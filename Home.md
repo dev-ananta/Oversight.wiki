@@ -1,12 +1,12 @@
-<head></head><p style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">Here’s the<span class="Apple-converted-space"> </span><strong>ready-to-paste GitHub Wiki markdown</strong><span class="Apple-converted-space"> </span>file based on your README, already formatted cleanly for a single-page wiki:</p><hr style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><pre style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><code class="language-markdown"># Oversight AI – 3-Step Artificial Intelligence System
+# Oversight AI – 3-Step Artificial Intelligence System
 
-&gt; **Discerning Eye** – An OpenAI-powered artificial intelligence system for generating comprehensive, structured reports with intelligent categorization and markdown export.
+**Discerning Eye** – An OpenAI-powered artificial intelligence system for generating comprehensive, structured reports with intelligent categorization and markdown export.
 
 ---
 
 ## 📘 Overview
 
-**Oversight AI** is a sophisticated 3-step artificial intelligence system powered by OpenAI's GPT models. It’s designed to **analyze topics comprehensively** and generate **detailed, structured reports**. Using a systematic approach to topic validation, research, categorization, and reporting, Oversight AI transforms information into actionable intelligence.
+**Oversight AI** is a sophisticated 3-step artificial intelligence system powered by OpenAI's GPT models. It’s designed to **analyze topics comprehensively** and generate **detailed, structured reports**. An OpenAI-powered artificial intelligence system utilized for conducting research pertaining to certain topics, then reporting the findings to the user. **Oversight AI** uses its **Discerning Eye** to provide information to the user to assist them in maintaining an oversight on the topic by generating reports or summaries regarding the topic selected.
 
 ---
 
