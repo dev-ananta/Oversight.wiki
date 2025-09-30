@@ -1,147 +1,487 @@
-# Home
+<head></head><p style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">Here’s the<span class="Apple-converted-space"> </span><strong>ready-to-paste GitHub Wiki markdown</strong><span class="Apple-converted-space"> </span>file based on your README, already formatted cleanly for a single-page wiki:</p><hr style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><pre style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><code class="language-markdown"># Oversight AI – 3-Step Artificial Intelligence System
 
-Welcome to the OversightAI Wiki! This wiki serves as a central hub for detailed information about the OversightAI project, a sophisticated 3-step artificial intelligence system designed to create comprehensive, categorized reports from any given topic.
-
-## Table of Contents
-
-1.  [**Getting Started**](#getting-started)
-    * [Introduction](#introduction)
-    * [Core Concepts](#core-concepts)
-    * [Installation Guide](#installation-guide)
-    * [Usage Examples](#usage-examples)
-
-2.  [**System Architecture**](#system-architecture)
-    * [3-Step Process Overview](#3-step-process-overview)
-    * [Core Components](#core-components)
-    * [Web Application & API](#web-application--api)
-
-3.  [**Features & Capabilities**](#features--capabilities)
-    * [Report Types](#report-types)
-    * [Key Capabilities](#key-capabilities)
-    * [Use Cases](#use-cases)
-
-4.  [**Development & Contribution**](#development--contribution)
-    * [Testing](#testing)
-    * [Configuration](#configuration)
-    * [Roadmap](#roadmap)
-    * [Contributing](#contributing)
-    * [License](#license)
-
-5.  [**Support**](#support)
-    * [Troubleshooting](#troubleshooting)
-    * [Contact & Community](#contact--community)
+&gt; **Discerning Eye** – An OpenAI-powered artificial intelligence system for generating comprehensive, structured reports with intelligent categorization and markdown export.
 
 ---
 
-## Getting Started
+## 📘 Overview
 
-### Introduction
+**Oversight AI** is a sophisticated 3-step artificial intelligence system powered by OpenAI's GPT models. It’s designed to **analyze topics comprehensively** and generate **detailed, structured reports**. Using a systematic approach to topic validation, research, categorization, and reporting, Oversight AI transforms information into actionable intelligence.
 
-OversightAI, with its "discerning eye," is a powerful AI system that turns raw information into structured, actionable intelligence. It's built on a methodical 3-step process that ensures topics are researched, information is intelligently categorized, and a professional, multi-format report is generated.
+---
 
-### Core Concepts
+## ⚙️ 3-Step Process
 
-* **Systematic Analysis:** The model uses a defined, sequential process to ensure thoroughness and consistency.
-* **Intelligent Categorization:** An "Information Architect" component uses a hybrid scoring algorithm to assess and rank information importance.
-* **Flexible Reporting:** The system can produce various report types (Executive, Detailed, Technical, Quick Summary) to suit different audience needs.
+### Step 1: Topic Input  
+- **Purpose:** Validate and prepare user-provided topics  
+- **Process:** Input validation, normalization, and formatting  
+- **Output:** Ready-to-process topic  
 
-### Installation Guide
+---
 
-Follow these steps to get OversightAI up and running on your local machine.
+### Step 2: Information Processing
 
-1.  **Prerequisites:** Ensure you have Python 3.8+ and `pip` installed.
-2.  **Clone the Repository:**
-    ```bash
-    git clone [https://github.com/RipScriptos/Oversight.git](https://github.com/RipScriptos/Oversight.git)
-    cd Oversight
-    ```
-3.  **Install Dependencies:**
-    ```bash
-    pip install -r requirements.txt
-    ```
-4.  **Configure Environment:** Copy the example `.env` file and customize your settings.
-    ```bash
-    cp .env.example .env
-    ```
-5.  See the [Installation page](installation.md) for more details.
+#### 2a. Compile Information (AI-Powered Research)  
+Oversight AI conducts deep research across multiple perspectives:  
+- Definitions and overviews  
+- Key principles and concepts  
+- Real-world applications  
+- Benefits and opportunities  
+- Challenges and risks  
+- Trends and future outlook  
+- Technical specifications  
 
-### Usage Examples
+**Output:** A comprehensive, AI-generated research dataset with timing metrics.
 
-* **Command Line Demo:** Run the quick-start demo.
-    ```bash
-    python run_demo.py
-    ```
-* **Web Interface:** Start the web application and access it via your browser.
-    ```bash
-    python app.py
-    ```
-* **Programmatic Usage:** Use the system as a library in your own Python projects.
-    ```python
-    from src.oversight_ai import OversightAI
+---
 
-    # See the programmatic usage guide for a full example.
-    ```
+#### 2b. Categorize Text  
+The Information Architect analyzes the compiled data using a hybrid scoring algorithm:  
+- Keyword importance  
+- Content angle  
+- Length and comprehensiveness  
 
-## System Architecture
+**Output:** Categorized data by importance:  
+- 🔥 High Priority – Critical information  
+- ⚖️ Medium Priority – Important context  
+- 📚 Low Priority – Supporting data  
+- 🪶 Supplementary – Background information
 
-### 3-Step Process Overview
+---
 
-1.  **Topic Input:** The user provides a topic, which is validated and formatted.
-2.  **Information Processing:** The system compiles extensive research and then categorizes the findings by importance.
-3.  **Output Generation:** A final, comprehensive report is generated in the requested format.
+### Step 3: Structured Report Generation  
+Oversight AI compiles the final report in a **3-section markdown format**:
 
-### Core Components
+**Section 1: Sources Used**  
+- GPT model metadata  
+- Research methodology  
+- Reliability indicators  
 
-* **`research_engine.py`:** Handles multi-angle research.
-* **`information_architect.py`:** Categorizes and scores the importance of information.
-* **`report_generator.py`:** Structures and formats the final report.
-* **`oversight_ai.py`:** The main controller that orchestrates the entire process.
+**Section 2: Speed &amp; Performance Metrics**  
+- Processing speed and ETA  
+- Content generation rate  
+- Quality assurance data  
 
-### Web Application & API
+**Section 3: Document Content**  
+- Executive summaries  
+- Detailed analysis  
+- Technical documentation  
+- Quick key-point summaries  
+- Categorized insights  
+- Actionable recommendations
 
-OversightAI includes a Flask-based web interface and a robust RESTful API.
+---
 
-* **Web Interface:** Provides a user-friendly way to interact with the system.
-* **API Endpoints:** A list of available API endpoints for programmatic access and integration. See the [API Documentation page](api_documentation.md) for a full list.
-
-## Features & Capabilities
+## 📑 Features
 
 ### Report Types
+1. **Executive Summary** – Strategic, high-level insights  
+2. **Detailed Report** – Comprehensive, categorized information  
+3. **Technical Report** – Implementation and methodology details  
+4. **Quick Summary** – Concise, highlight-focused overview  
 
-OversightAI can generate four distinct types of reports to cater to different needs:
-* **Executive Summary:** High-level strategic insights.
-* **Detailed Report:** A full, comprehensive analysis.
-* **Technical Report:** In-depth technical analysis and methodology.
-* **Quick Summary:** A concise overview of key highlights.
-
-### Key Capabilities
-
-* **Multi-angle Research:** Ensures topics are explored from all relevant perspectives.
-* **Intelligent Categorization:** Uses a hybrid algorithm for precise importance scoring.
-* **Flexible Reporting:** Offers multiple output formats.
-* **Quality Metrics:** Provides confidence scores and reliability assessments.
-
-### Use Cases
-
-* **Business Intelligence:** Market research and competitive analysis.
-* **Academic Research:** Literature reviews and topic exploration.
-* **Technical Documentation:** Risk analysis and technology assessment.
+### Capabilities
+- GPT-3.5 &amp; GPT-4 integration  
+- Multi-angle research and synthesis  
+- Intelligent categorization by priority  
+- Structured 3-section markdown output  
+- Export to `.md` or `.txt`  
+- Real-time performance metrics  
+- Confidence scoring and validation  
+- Session tracking and history  
 
 ---
 
-## Development & Contribution
+## 🛠️ Installation &amp; Setup
 
-* **Testing:** Details on running the test suite to ensure system integrity.
-* **Configuration:** A detailed guide to all available environment variables and configuration options.
-* **Roadmap:** A list of planned features and performance improvements.
-* **Contributing:** Guidelines for forking the repository, creating pull requests, and contributing to the project.
-* **License:** Information about the project's license.
+### Prerequisites
+- **Python:** 3.8+  
+- **pip:** Installed  
+- **OpenAI API key:** Required  
+
+Additional platform-specific requirements:  
+- **macOS:** Xcode CLI Tools, Homebrew  
+- **Windows:** Visual C++ 14.0+, Windows 10+  
+- **Linux:** `python3-dev`, `python3-venv`, and development tools  
 
 ---
 
-## Support
+### Installation Steps
 
-* **Troubleshooting:** Common issues and solutions.
-* **Contact & Community:** Links to open issues, discussion forums, and other support channels.
+1. **Clone the Repository**  
+   ```bash
+   rm -rf Oversight
+   git clone https://github.com/RipScriptos/Oversight.git
+   cd Oversight
+</code></pre><ol start="2" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><li><p><strong>Create and Activate Virtual Environment</strong></p><pre><code class="language-bash">python3 -m venv oversight_env
+source oversight_env/bin/activate   # macOS/Linux
+oversight_env\Scripts\activate      # Windows
+</code></pre></li><li><p><strong>Install Dependencies</strong></p><pre><code class="language-bash">pip install -r requirements.txt
+</code></pre></li><li><p><strong>Configure Environment Variables</strong></p><pre><code class="language-env">OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_MODEL=gpt-3.5-turbo
+OPENAI_MAX_TOKENS=2000
+OPENAI_TEMPERATURE=0.7
+</code></pre></li></ol><hr style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><h2 style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">▶️ Usage</h2><h3 style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">Command Line Demo</h3><pre style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><code class="language-bash">python3 run_demo.py
+</code></pre><h3 style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">Web Interface</h3><pre style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><code class="language-bash">python3 app.py
+</code></pre><p style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">Access via:<span class="Apple-converted-space"> </span><code inline="">http://localhost:12001</code></p><hr style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><h3 style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">Programmatic Example</h3><pre style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><code class="language-python">from src.oversight_ai import OversightAI
 
-***
+oversight_ai = OversightAI()
+result = oversight_ai.process_topic("Artificial Intelligence", "detailed")
+
+if result['success']:
+    print(result['markdown_report'])
+else:
+    print(f"Error: {result['error']}")
+</code></pre><hr style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><h2 style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">🌐 API Endpoints</h2>
+Method | Endpoint | Description
+-- | -- | --
+POST | /api/analyze | Analyze a topic
+GET | /api/status/<session_id> | Check analysis status
+GET | /api/results/<session_id> | Retrieve results
+GET | /api/download/<session_id> | Download markdown report
+GET | /api/download/<session_id>/text | Download text report
+GET | /api/history | Retrieve session history
+GET | /api/statistics | Get performance metrics
+
+<p style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">More help:<span class="Apple-converted-space"> </span><a href="https://github.com/RipScriptos/Oversight/issues">Issues Page</a></p><hr style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><h2 style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">🛣️ Roadmap</h2><ul style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><li><p>Multi-model support (Claude, Gemini, etc.)</p></li><li><p>Advanced caching</p></li><li><p>Batch processing</p></li><li><p>Custom templates</p></li><li><p>Real-time collaboration</p></li><li><p>Enhanced analytics</p></li><li><p>External API integrations</p></li></ul><hr style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><p style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><strong>Oversight AI</strong><span class="Apple-converted-space"> </span>– Turning information into actionable intelligence through structured analysis, intelligent categorization, and professional reporting.</p><pre style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><code>
+---
+
+✅ **How to use it:**  
+- Go to your repository’s **Wiki** tab.  
+- Click **“Create the first page”** or **“New Page”**.  
+- Paste this markdown exactly as-is.  
+- Name the page `Home` or `Overview` (common Wiki convention).  
+
+Would you like me to generate a short **sidebar.md** too (for navigation if you add more pages later)? (It’s optional but improves the wiki UX.)
+</code></pre>Here’s the **ready-to-paste GitHub Wiki markdown** file based on your README, already formatted cleanly for a single-page wiki:
+
+---
+
+````markdown
+# Oversight AI – 3-Step Artificial Intelligence System
+
+> **Discerning Eye** – An OpenAI-powered artificial intelligence system for generating comprehensive, structured reports with intelligent categorization and markdown export.
+
+---
+
+## 📘 Overview
+
+**Oversight AI** is a sophisticated 3-step artificial intelligence system powered by OpenAI's GPT models. It’s designed to **analyze topics comprehensively** and generate **detailed, structured reports**. Using a systematic approach to topic validation, research, categorization, and reporting, Oversight AI transforms information into actionable intelligence.
+
+---
+
+## ⚙️ 3-Step Process
+
+### Step 1: Topic Input  
+- **Purpose:** Validate and prepare user-provided topics  
+- **Process:** Input validation, normalization, and formatting  
+- **Output:** Ready-to-process topic  
+
+---
+
+### Step 2: Information Processing
+
+#### 2a. Compile Information (AI-Powered Research)  
+Oversight AI conducts deep research across multiple perspectives:  
+- Definitions and overviews  
+- Key principles and concepts  
+- Real-world applications  
+- Benefits and opportunities  
+- Challenges and risks  
+- Trends and future outlook  
+- Technical specifications  
+
+**Output:** A comprehensive, AI-generated research dataset with timing metrics.
+
+---
+
+#### 2b. Categorize Text  
+The Information Architect analyzes the compiled data using a hybrid scoring algorithm:  
+- Keyword importance  
+- Content angle  
+- Length and comprehensiveness  
+
+**Output:** Categorized data by importance:  
+- 🔥 High Priority – Critical information  
+- ⚖️ Medium Priority – Important context  
+- 📚 Low Priority – Supporting data  
+- 🪶 Supplementary – Background information
+
+---
+
+### Step 3: Structured Report Generation  
+Oversight AI compiles the final report in a **3-section markdown format**:
+
+**Section 1: Sources Used**  
+- GPT model metadata  
+- Research methodology  
+- Reliability indicators  
+
+**Section 2: Speed & Performance Metrics**  
+- Processing speed and ETA  
+- Content generation rate  
+- Quality assurance data  
+
+**Section 3: Document Content**  
+- Executive summaries  
+- Detailed analysis  
+- Technical documentation  
+- Quick key-point summaries  
+- Categorized insights  
+- Actionable recommendations
+
+---
+
+## 📑 Features
+
+### Report Types
+1. **Executive Summary** – Strategic, high-level insights  
+2. **Detailed Report** – Comprehensive, categorized information  
+3. **Technical Report** – Implementation and methodology details  
+4. **Quick Summary** – Concise, highlight-focused overview  
+
+### Capabilities
+- GPT-3.5 & GPT-4 integration  
+- Multi-angle research and synthesis  
+- Intelligent categorization by priority  
+- Structured 3-section markdown output  
+- Export to `.md` or `.txt`  
+- Real-time performance metrics  
+- Confidence scoring and validation  
+- Session tracking and history  
+
+---
+
+## 🛠️ Installation & Setup
+
+### Prerequisites
+- **Python:** 3.8+  
+- **pip:** Installed  
+- **OpenAI API key:** Required  
+
+Additional platform-specific requirements:  
+- **macOS:** Xcode CLI Tools, Homebrew  
+- **Windows:** Visual C++ 14.0+, Windows 10+  
+- **Linux:** `python3-dev`, `python3-venv`, and development tools  
+
+---
+
+### Installation Steps
+
+1. **Clone the Repository**  
+   ```bash
+   rm -rf Oversight
+   git clone https://github.com/RipScriptos/Oversight.git
+   cd Oversight
+````
+
+2. **Create and Activate Virtual Environment**
+
+   ```bash
+   python3 -m venv oversight_env
+   source oversight_env/bin/activate   # macOS/Linux
+   oversight_env\Scripts\activate      # Windows
+   ```
+
+3. **Install Dependencies**
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Configure Environment Variables**
+
+   ```env
+   OPENAI_API_KEY=your_openai_api_key_here
+   OPENAI_MODEL=gpt-3.5-turbo
+   OPENAI_MAX_TOKENS=2000
+   OPENAI_TEMPERATURE=0.7
+   ```
+
+---
+
+## ▶️ Usage
+
+### Command Line Demo
+
+```bash
+python3 run_demo.py
+```
+
+### Web Interface
+
+```bash
+python3 app.py
+```
+
+Access via: `http://localhost:12001`
+
+---
+
+### Programmatic Example
+
+```python
+from src.oversight_ai import OversightAI
+
+oversight_ai = OversightAI()
+result = oversight_ai.process_topic("Artificial Intelligence", "detailed")
+
+if result['success']:
+    print(result['markdown_report'])
+else:
+    print(f"Error: {result['error']}")
+```
+
+---
+
+## 🌐 API Endpoints
+
+| Method | Endpoint                          | Description              |
+| ------ | --------------------------------- | ------------------------ |
+| POST   | `/api/analyze`                    | Analyze a topic          |
+| GET    | `/api/status/<session_id>`        | Check analysis status    |
+| GET    | `/api/results/<session_id>`       | Retrieve results         |
+| GET    | `/api/download/<session_id>`      | Download markdown report |
+| GET    | `/api/download/<session_id>/text` | Download text report     |
+| GET    | `/api/history`                    | Retrieve session history |
+| GET    | `/api/statistics`                 | Get performance metrics  |
+
+---
+
+## 🧠 System Architecture
+
+* **Research Engine** – AI-powered topic analysis
+* **Information Architect** – Priority scoring and categorization
+* **Report Generator** – Structured markdown report creation
+* **Oversight AI Controller** – Process orchestration and session management
+* **Web App (Flask)** – REST API and browser interface
+
+---
+
+## 🧪 Testing
+
+Run component tests (no API key required):
+
+```bash
+python test_simple.py
+```
+
+Run integration tests (mocked OpenAI):
+
+```bash
+python test_integration.py
+```
+
+---
+
+## ⚙️ Configuration
+
+| Variable             | Description            | Default       |
+| -------------------- | ---------------------- | ------------- |
+| `OPENAI_API_KEY`     | OpenAI API key         | Required      |
+| `OPENAI_MODEL`       | Model name             | gpt-3.5-turbo |
+| `OPENAI_MAX_TOKENS`  | Max tokens per request | 2000          |
+| `OPENAI_TEMPERATURE` | Creativity level       | 0.7           |
+| `PORT`               | Server port            | 12001         |
+
+---
+
+## 📊 Performance Metrics
+
+* Processing time per topic
+* Word generation rate
+* API latency and reliability
+* Quality and confidence scores
+* Success/failure rates
+* Categorization effectiveness
+* System usage statistics
+
+---
+
+## ✅ Quality Assurance
+
+* Categorization confidence scoring
+* Input and output validation
+* Format consistency checks
+* Distribution balance and reliability metrics
+
+---
+
+## 📈 Use Cases
+
+### Business Intelligence
+
+* Market analysis
+* Competitive intelligence
+* Strategy support
+
+### Academic Research
+
+* Literature review
+* Methodology guidance
+* Topic exploration
+
+### Technical Documentation
+
+* Risk analysis
+* Implementation planning
+* Best practices
+
+---
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a new feature branch
+3. Commit your changes
+4. Add relevant tests
+5. Open a pull request
+
+---
+
+## 📜 License
+
+This project is licensed under the **Unlicense** – see [[LICENSE](https://github.com/RipScriptos/Oversight/wiki/blob/main/LICENSE)](../blob/main/LICENSE).
+
+---
+
+## 🩹 Troubleshooting
+
+| Issue               | Solution                                    |
+| ------------------- | ------------------------------------------- |
+| Missing API key     | Add `OPENAI_API_KEY` in `.env`              |
+| Rate limit exceeded | Retry later or upgrade your plan            |
+| Invalid model       | Verify model availability (`gpt-3.5-turbo`) |
+| Python not found    | Use `python3` or install Python 3.8+        |
+| Port conflict       | Change `PORT` in `.env`                     |
+
+More help: [[Issues Page](https://github.com/RipScriptos/Oversight/issues)](https://github.com/RipScriptos/Oversight/issues)
+
+---
+
+## 🛣️ Roadmap
+
+* Multi-model support (Claude, Gemini, etc.)
+* Advanced caching
+* Batch processing
+* Custom templates
+* Real-time collaboration
+* Enhanced analytics
+* External API integrations
+
+---
+
+**Oversight AI** – Turning information into actionable intelligence through structured analysis, intelligent categorization, and professional reporting.
+
+```
+
+---
+
+✅ **How to use it:**  
+- Go to your repository’s **Wiki** tab.  
+- Click **“Create the first page”** or **“New Page”**.  
+- Paste this markdown exactly as-is.  
+- Name the page `Home` or `Overview` (common Wiki convention).  
+
+Would you like me to generate a short **sidebar.md** too (for navigation if you add more pages later)? (It’s optional but improves the wiki UX.)
+```
