@@ -461,6 +461,8 @@ More help: [[Issues Page](https://github.com/RipScriptos/Oversight/issues)](http
 
 ## 🛣️ Roadmap
 
+[![](https://img.shields.io/badge/Code_Pen_|_Embed--Unfinished_-242424?logo=codepen&logoColor=white&style=for-the-badge)](https://codepen.io/Anant-Scriptos-Parikh/pen/RNrRQPX)
+
 * Multi-model support (Claude, Gemini, etc.)
 * Advanced caching
 * Batch processing
